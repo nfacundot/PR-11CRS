@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: cf8d125987f29d74aa378f37671fd905
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/Scripts/Vehicles/Car/AISensor.cs
+  uploadId: 890518

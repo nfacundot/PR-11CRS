@@ -1,0 +1,7 @@
+{
+    "name": "Citywright.Lite",
+    "rootNamespace": "Citywright.Lite",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

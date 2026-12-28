@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f041fb8b10eb47e45a1399db2e609837
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 424122
+  packageName: "Citywright Lite \u2013 Procedural City District"
+  packageVersion: 1.0.0
+  assetPath: Assets/Citywright Lite/Runtime/Resources/CitywrightLite/Lit Built-in.mat
+  uploadId: 1036566

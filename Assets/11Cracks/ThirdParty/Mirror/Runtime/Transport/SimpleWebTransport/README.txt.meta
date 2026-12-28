@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0e3971d5783109f4d9ce93c7a689d701
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/ThirdParty/Mirror/Runtime/Transport/SimpleWebTransport/README.txt
+  uploadId: 890518

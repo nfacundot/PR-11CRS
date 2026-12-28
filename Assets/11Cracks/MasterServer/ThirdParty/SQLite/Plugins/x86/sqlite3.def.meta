@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 91a6cc7a3b1eedc4f9077cbf09f014fd
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/MasterServer/ThirdParty/SQLite/Plugins/x86/sqlite3.def
+  uploadId: 890518

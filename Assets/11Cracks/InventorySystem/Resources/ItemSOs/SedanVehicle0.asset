@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c9bcde939acdfa42be2c205f535f919, type: 3}
+  m_Name: SedanVehicle0
+  m_EditorClassIdentifier: 
+  uniqueName: Sedan
+  modelPrefab: {fileID: 3387144550855926460, guid: b85ce8002b09bb34faff117c6722a636,
+    type: 3}
+  sprite: {fileID: 21300000, guid: a184ffd463a3fe5438f4a6eeb90f14e8, type: 3}
+  stackSize: 1
+  tooltipText: '<b>{NAME}</b>
+
+
+    Sedan Car
+
+
+    <b>Sell Price:</b> {SELL_PRICE}'
+  rarity: 1
+  price: 2200
+  sellPrice: 1100
+  vehiclePrefab: {fileID: 3876671553078037788, guid: 9a35fe7a80eb5e54daec855efe62748c,
+    type: 3}

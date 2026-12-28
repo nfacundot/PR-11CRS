@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 0ac47895daca5c74693b03896c8eb6be
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/Scripts/Weapon
+    Wheel/WeaponWheelSystem.cs
+  uploadId: 890518

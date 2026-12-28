@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c9bcde939acdfa42be2c205f535f919, type: 3}
+  m_Name: SportsVehicle0
+  m_EditorClassIdentifier: 
+  uniqueName: SportsCar
+  modelPrefab: {fileID: 3387144550855926460, guid: 794b99b94a72ecf4f8ebab147839dd8e,
+    type: 3}
+  sprite: {fileID: 21300000, guid: 5df8e533c0be5d74eb7a6c8b40728fcb, type: 3}
+  stackSize: 1
+  tooltipText: '<b>{NAME}</b>
+
+
+    Sports Car
+
+
+    <b>Sell Price:</b> {SELL_PRICE}'
+  rarity: 2
+  price: 4000
+  sellPrice: 2000
+  vehiclePrefab: {fileID: 3941062187830873066, guid: b49d546f4b35e7140904ddeafb9f4354,
+    type: 3}

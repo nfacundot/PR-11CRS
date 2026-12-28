@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b297a60c0ddf0ee4dabefaf158fb097d
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/Scripts/Vehicles/Plane/AeroplaneUserControl2Axis.cs
+  uploadId: 890518

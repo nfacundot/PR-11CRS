@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9fc34b606ac10c847a58163abc0320ee
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 424122
+  packageName: "Citywright Lite \u2013 Procedural City District"
+  packageVersion: 1.0.0
+  assetPath: Assets/Citywright Lite/Runtime/Resources/CitywrightLite/Variants/Lit
+    URP Emission.mat
+  uploadId: 1036566

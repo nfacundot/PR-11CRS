@@ -1,0 +1,15 @@
+<linker>
+  <!-- LiteNetLib (NetPacketProcessor/NetSerializer) serializa y deserializa los paquetes del
+       MasterServer mediante reflexion sobre sus propiedades. En Android (IL2CPP + managed
+       stripping) se eliminaban los getters/setters y los paquetes llegaban vacios:
+       AuthResponsePacket.Code = 0 (vuelta al login) y ParseException "Undefined packet". -->
+  <assembly fullname="Assembly-CSharp">
+    <namespace fullname="Cracks11.MasterServer" preserve="all" />
+  </assembly>
+
+  <!-- UMA usa ConditionalWeakTable.GetOrCreateValue con clases privadas anidadas
+       (BakedMeshOrigin, SourceFingerprint, ModifierOrigin, BakedPreparation...). IL2CPP
+       eliminaba sus constructores por defecto y lanzaba MissingMethodException al abrir el
+       creador de avatar, dejando el fade negro bloqueado. -->
+  <assembly fullname="UMA_Core" preserve="all" />
+</linker>

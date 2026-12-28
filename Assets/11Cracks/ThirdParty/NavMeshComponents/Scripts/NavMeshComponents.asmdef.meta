@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e2d7447cdd19fde4590568218562acc0
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/ThirdParty/NavMeshComponents/Scripts/NavMeshComponents.asmdef
+  uploadId: 890518

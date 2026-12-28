@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 01d8bde1ae60aad4fa4f2284c4710a15
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Resources/BuildInfo.asset
+  uploadId: 890518

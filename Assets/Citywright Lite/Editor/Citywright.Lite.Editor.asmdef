@@ -1,0 +1,8 @@
+{
+    "name": "Citywright.Lite.Editor",
+    "rootNamespace": "Citywright.Lite.Editor",
+    "references": [ "Citywright.Lite" ],
+    "includePlatforms": [ "Editor" ],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

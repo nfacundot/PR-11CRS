@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29759df5016d33c47a677e4aab2eaac5, type: 3}
+  m_Name: BathroomVanity04
+  m_EditorClassIdentifier: Assembly-CSharp::Cracks11.BSystem.PlaceableSO
+  uniqueName: BathroomVanity04
+  category: "Furnishings/Ba\xF1o/Muebles de ba\xF1o"
+  displayName: "Mueble de ba\xF1o 04"
+  type: 0
+  size: {x: 0.87396914, y: 0.68299854, z: 0.5354209}
+  modelPrefab: {fileID: 0}
+  modelScale: 0.5
+  sprite: {fileID: 0}
+  modelResourcePath: FurnitureModels/BathroomVanity04
+  spriteResourcePath: FurnitureSprites/BathroomVanity04
+  price: 110
+  sellPrice: 55

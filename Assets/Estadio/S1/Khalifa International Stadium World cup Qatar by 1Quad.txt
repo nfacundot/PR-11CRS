@@ -1,0 +1,27 @@
+Title: Khalifa International Stadium World cup Qatar
+URL: http://sketchfab.com/3d-models/khalifa-international-stadium-world-cup-qatar-1944f9b033f24ea68b90e82e173e0c66
+Author: https://sketchfab.com/1.Quad
+
+Vertices: 1582772
+Polygons: 2500337
+Animations: 0
+
+Download Date: 11/12/2026
+Download Format: GLTF
+Download Path: C:\Users\nel_a\Downloads\Ripper\Downloads\1Quad\03- Khalifa.International.Stadium.World.cup.Qatar\
+Download File: 1944f9b033f24ea68b90e82e173e0c66.gltf
+
+Textures: 13
+#1: 113f0747ef464571845e637663e74879_RGB_nets.png
+#2: 28375bbb949345beb983d0fed1634577_RGB_HighRiseGlass0016_1_350.jpeg
+#3: 39be3e0cac5342e8a20d8877fa11004c_R_glass_rough.jpeg
+#4: 4d959be0d8d84d67b6e0070ea6faf8ff_N_Wall_normals.jpeg
+#5: 7f2b67c44338456283c2ff4df2c0e7b5_N_glass_normals.jpeg
+#6: 82464051946c43e0a20509f6df1cf014_RGB_Seamless-Concrete-Wall-Texture.jpeg
+#7: 97052ec85e5f47bd875f6899c807a6ef_RGB_internal_ground_ao_texture.jpeg
+#8: 9cbeda0a591244b1b428f25b09c50c93_RGB_olmp_red_withoutlines.jpeg
+#9: 9dd79f2e756b4b34b708e4a22f863e03_RGB_glass_color.jpeg
+#10: a75913d8637d42c5a79c124a9303a4f6_RGB_Wall.jpeg
+#11: b2197e41df96406c8e445bcae936f3c2_R_wall_rogh.jpeg
+#12: e25b224bf9534b4a82ef0318d7c4d8a0_RGB_wall_red.jpeg
+#13: fec74470b5b44d38972c559bc8fa9652_RGB_grass_color.jpeg

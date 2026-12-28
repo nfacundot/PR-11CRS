@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8372844704d3dda4c826e131245f1c52
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/Textures/UI/Prefabs/ServerInfoPrefab.prefab
+  uploadId: 890518

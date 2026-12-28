@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29759df5016d33c47a677e4aab2eaac5, type: 3}
+  m_Name: Chair09
+  m_EditorClassIdentifier: Assembly-CSharp::Cracks11.BSystem.PlaceableSO
+  uniqueName: Chair09
+  category: Furnishings/Sillas
+  displayName: Silla 09
+  type: 0
+  size: {x: 0.5533176, y: 1.069391, z: 0.6733506}
+  modelPrefab: {fileID: 0}
+  modelScale: 0.5
+  sprite: {fileID: 0}
+  modelResourcePath: FurnitureModels/Chair09
+  spriteResourcePath: FurnitureSprites/Chair09
+  price: 50
+  sellPrice: 25

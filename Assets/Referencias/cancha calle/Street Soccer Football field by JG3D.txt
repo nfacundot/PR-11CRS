@@ -1,0 +1,18 @@
+Title: Street Soccer Football field
+URL: http://sketchfab.com/3d-models/street-soccer-football-field-c0db432612a541c78c065847279c1e43
+Author: https://sketchfab.com/jg-3d
+
+Vertices: 102520
+Polygons: 160393
+Animations: 0
+
+Download Date: 21/12/2026
+Download Format: FBX
+Download Path: C:\Users\nel_a\Downloads\Ripper\Downloads\JG3D\01- Street.Soccer.Football.field\
+Download File: c0db432612a541c78c065847279c1e43.fbx
+
+Textures: 4
+#1: 1fc735cca0314504b5dcd8580cb9f0cf_N_Streetsoccer_Normal.png
+#2: 388c66bef50c4d008985df70e3dd3e07_R_Streetsoccer_Metal.png
+#3: 88c0e24fe57547599aa8d6755a018e63_R_Streetsoccer_Roughness.png
+#4: d33bb50018c2429dadbd4d20bc73846e_RGB_StreetSoccer_Diffuse.jpeg

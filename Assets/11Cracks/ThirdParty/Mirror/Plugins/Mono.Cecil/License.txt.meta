@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ab858db5ebbb0d542a9acd197669cb5a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/ThirdParty/Mirror/Plugins/Mono.Cecil/License.txt
+  uploadId: 890518

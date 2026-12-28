@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cdde23902d81f9947b443ebd00a62255
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 241288
+  packageName: Advanced Multiplayer Game Template
+  packageVersion: 1.13
+  assetPath: Assets/Advanced Multiplayer Game Template by Redicion Studio/Scripts/Network/DeathCanvas.prefab
+  uploadId: 890518

@@ -1,0 +1,19 @@
+Title: Soccer Training Mannequin
+URL: http://sketchfab.com/3d-models/soccer-training-mannequin-0c5d93b2a6d84034a2ef56968a5e8e84
+Author: https://sketchfab.com/immersive-b
+
+Vertices: 2336
+Polygons: 4620
+Animations: 0
+
+Download Date: 17/12/2026
+Download Format: FBX
+Download Path: C:\Users\nel_a\Downloads\Ripper\Downloads\immersiveb\01- Soccer.Training.Mannequin\
+Download File: 0c5d93b2a6d84034a2ef56968a5e8e84.fbx
+
+Textures: 5
+#1: 108a775d98f14ae585ffb5af61740557_R_Mannequin_Metallic.png
+#2: 48f88e638f6d49078fa06c871efbee04_RGB_internal_ground_ao_texture.jpeg
+#3: 52682231d21f467aad0a1b30650d6ba0_R_Mannequin_Roughness.png
+#4: 5601bec044a540dfb5fe58eb24537b3d_N_Mannequin_Normal.png
+#5: 5b8d38f1031b4351a7fe68a46aded836_RGB_Mannequin_BaseColor.png
